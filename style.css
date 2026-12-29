@@ -1,0 +1,384 @@
+
+/* =====================================
+   VAISHNAVI.A - CREATIVE PORTFOLIO
+   Midnight Purple Theme
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --background: #101225;
+    --surface: #191b35;
+    --surface-light: #222544;
+    --purple: #a78bfa;
+    --lavender: #c4b5fd;
+    --white: #f4f1ff;
+    --muted: #aaa9c5;
+    --border: rgba(167, 139, 250, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background: var(--background);
+    color: var(--white);
+    line-height: 1.8;
+}
+
+/* HEADER */
+
+header {
+    background: rgba(16, 18, 37, 0.96);
+    padding: 25px 15px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+header h1 span {
+    color: var(--purple);
+}
+
+header p {
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    display: inline-block;
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 12px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--purple);
+    transform: translateY(-3px);
+}
+
+/* DIVIDERS */
+
+hr {
+    border: none;
+    height: 1px;
+    background: var(--border);
+}
+
+/* MAIN */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+/* SECTIONS */
+
+section {
+    background: var(--surface);
+    padding: 42px;
+    margin: 30px 0;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+    transition: 0.3s ease;
+}
+
+section h2 {
+    color: var(--lavender);
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+section h3 {
+    color: var(--purple);
+    margin: 20px 0 10px;
+}
+
+section p {
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+/* HERO SECTION */
+
+section[aria-labelledby="hero-title"] {
+    text-align: center;
+    padding: 75px 35px;
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(139, 92, 246, 0.22),
+            transparent 45%
+        ),
+        linear-gradient(135deg, #191b35, #222044);
+    border: 1px solid rgba(167, 139, 250, 0.35);
+}
+
+section[aria-labelledby="hero-title"] > p:first-child {
+    color: var(--purple);
+    font-weight: 700;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+#hero-title {
+    font-size: 48px;
+    color: var(--white);
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+#hero-title strong {
+    color: var(--purple);
+}
+
+section[aria-labelledby="hero-title"] h2 {
+    color: var(--lavender);
+}
+
+/* LINKS */
+
+section a {
+    color: var(--lavender);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+section a:hover {
+    color: white;
+    text-shadow: 0 0 12px var(--purple);
+}
+
+/* PROFILE IMAGE */
+
+figure {
+    text-align: center;
+    margin: 25px 0;
+}
+
+figure img {
+    width: 185px;
+    height: 185px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--purple);
+    padding: 5px;
+    box-shadow: 0 0 25px rgba(167, 139, 250, 0.3);
+    transition: 0.4s;
+}
+
+figure img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(167, 139, 250, 0.5);
+}
+
+figcaption {
+    color: var(--lavender);
+    margin-top: 12px;
+    font-weight: 700;
+}
+
+/* LISTS */
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin: 9px 0;
+    color: var(--muted);
+}
+
+/* EDUCATION AND JOURNEY */
+
+article {
+    background: var(--surface-light);
+    padding: 22px;
+    margin: 18px 0;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--purple);
+    border-radius: 12px;
+    transition: 0.35s ease;
+}
+
+article:hover {
+    transform: translateX(7px);
+    background: #292849;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+article h3 {
+    margin-top: 0;
+}
+
+/* TECHNICAL SKILLS */
+
+#skills ul {
+    margin-bottom: 22px;
+}
+
+#skills li {
+    display: inline-block;
+    list-style: none;
+    background: rgba(167, 139, 250, 0.12);
+    border: 1px solid var(--border);
+    color: var(--lavender);
+    padding: 8px 17px;
+    margin: 6px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#skills li:hover {
+    background: var(--purple);
+    color: #101225;
+    transform: translateY(-4px);
+}
+
+/* RESUME */
+
+#resume {
+    text-align: center;
+    background:
+        linear-gradient(135deg, #222044, #191b35);
+}
+
+#resume a {
+    display: inline-block;
+    background: linear-gradient(135deg, #8b5cf6, #a78bfa);
+    color: #101225;
+    padding: 12px 24px;
+    margin: 10px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+#resume a:hover {
+    background: white;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(167, 139, 250, 0.3);
+    text-decoration: none;
+}
+
+/* CONTACT */
+
+address {
+    background: var(--surface-light);
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    font-style: normal;
+}
+
+address p {
+    margin-bottom: 12px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b0d1b;
+    color: var(--white);
+    text-align: center;
+    padding: 38px 15px;
+    border-top: 1px solid var(--border);
+}
+
+footer h3 {
+    color: var(--purple);
+    font-size: 26px;
+}
+
+footer p {
+    color: var(--muted);
+    margin: 10px 0;
+}
+
+footer a {
+    color: var(--lavender);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7854c7;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 6px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 25px 18px;
+        margin: 20px 0;
+    }
+
+    #hero-title {
+        font-size: 32px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    figure img {
+        width: 150px;
+        height: 150px;
+    }
+
+    #skills li {
+        font-size: 13px;
+    }
+}
